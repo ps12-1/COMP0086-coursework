@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# output written when the scripts are run (the published copies are in results/)
+/fig/
+/out/

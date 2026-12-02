@@ -1,0 +1,484 @@
+{
+ "metrics": {
+  "collection frequency $\\mathrm{cf}_w$": {
+   "keyword_ranks": {
+    "bayesian": 228,
+    "graphical": 1475,
+    "gaussian": 55,
+    "support": 316,
+    "vector": 22,
+    "kernel": 237,
+    "representation": 43,
+    "regression": 254,
+    "classification": 81
+   },
+   "top12": [
+    "network",
+    "model",
+    "learning",
+    "function",
+    "input",
+    "neural",
+    "set",
+    "system",
+    "algorithm",
+    "data",
+    "training",
+    "unit"
+   ],
+   "n_rare_in_top500": 0
+  },
+  "document frequency $\\mathrm{df}_w$": {
+   "keyword_ranks": {
+    "bayesian": 669,
+    "graphical": 2028,
+    "gaussian": 154,
+    "support": 325,
+    "vector": 44,
+    "kernel": 1041,
+    "representation": 89,
+    "regression": 679,
+    "classification": 221
+   },
+   "top12": [
+    "result",
+    "neural",
+    "function",
+    "set",
+    "system",
+    "network",
+    "number",
+    "model",
+    "input",
+    "references",
+    "abstract",
+    "problem"
+   ],
+   "n_rare_in_top500": 0
+  },
+  "idf$_w=\\log(D/\\mathrm{df}_w)$": {
+   "keyword_ranks": {
+    "bayesian": 11746,
+    "graphical": 10385,
+    "gaussian": 12266,
+    "support": 12095,
+    "vector": 12376,
+    "kernel": 11380,
+    "representation": 12331,
+    "regression": 11744,
+    "classification": 12198
+   },
+   "top12": [
+    "abi",
+    "abl",
+    "abundances",
+    "achr",
+    "adauboost",
+    "addemup",
+    "agrin",
+    "aifnn",
+    "aisb",
+    "allocator",
+    "alvis",
+    "analyte"
+   ],
+   "n_rare_in_top500": 500
+  },
+  "tf-idf $\\sum_d\\mathrm{tf}_{dw}\\,\\mathrm{idf}_w$": {
+   "keyword_ranks": {
+    "bayesian": 88,
+    "graphical": 1256,
+    "gaussian": 31,
+    "support": 319,
+    "vector": 26,
+    "kernel": 52,
+    "representation": 63,
+    "regression": 109,
+    "classification": 49
+   },
+   "top12": [
+    "neuron",
+    "cell",
+    "unit",
+    "training",
+    "image",
+    "learning",
+    "object",
+    "hidden",
+    "classifier",
+    "layer",
+    "weight",
+    "network"
+   ],
+   "n_rare_in_top500": 0
+  },
+  "sublinear tf-idf $\\sum_d(1+\\log\\mathrm{tf}_{dw})\\,\\mathrm{idf}_w$": {
+   "keyword_ranks": {
+    "bayesian": 130,
+    "graphical": 1578,
+    "gaussian": 10,
+    "support": 352,
+    "vector": 24,
+    "kernel": 236,
+    "representation": 37,
+    "regression": 170,
+    "classification": 20
+   },
+   "top12": [
+    "neuron",
+    "cell",
+    "hidden",
+    "image",
+    "training",
+    "layer",
+    "recognition",
+    "unit",
+    "fig",
+    "gaussian",
+    "noise",
+    "visual"
+   ],
+   "n_rare_in_top500": 0
+  },
+  "length-normalised tf-idf $\\sum_d\\frac{\\mathrm{tf}_{dw}}{N_d}\\mathrm{idf}_w$": {
+   "keyword_ranks": {
+    "bayesian": 92,
+    "graphical": 1300,
+    "gaussian": 29,
+    "support": 336,
+    "vector": 24,
+    "kernel": 48,
+    "representation": 68,
+    "regression": 104,
+    "classification": 54
+   },
+   "top12": [
+    "neuron",
+    "cell",
+    "unit",
+    "training",
+    "learning",
+    "image",
+    "object",
+    "visual",
+    "circuit",
+    "hidden",
+    "speech",
+    "weight"
+   ],
+   "n_rare_in_top500": 0
+  },
+  "log-entropy $\\sum_d\\log(1+\\mathrm{tf}_{dw})\\,(1-\\frac{H_w}{\\log D})$": {
+   "keyword_ranks": {
+    "bayesian": 179,
+    "graphical": 1480,
+    "gaussian": 33,
+    "support": 221,
+    "vector": 14,
+    "kernel": 237,
+    "representation": 31,
+    "regression": 206,
+    "classification": 68
+   },
+   "top12": [
+    "unit",
+    "model",
+    "learning",
+    "network",
+    "algorithm",
+    "neuron",
+    "weight",
+    "data",
+    "training",
+    "error",
+    "pattern",
+    "input"
+   ],
+   "n_rare_in_top500": 0
+  },
+  "burstiness $\\mathrm{cf}_w/\\mathrm{df}_w$": {
+   "keyword_ranks": {
+    "bayesian": 1171,
+    "graphical": 3095,
+    "gaussian": 1055,
+    "support": 3896,
+    "vector": 863,
+    "kernel": 712,
+    "representation": 1418,
+    "regression": 1270,
+    "classification": 1271
+   },
+   "top12": [
+    "dialogue",
+    "lrta",
+    "predisposition",
+    "oam",
+    "ecam",
+    "cmm",
+    "sulu",
+    "ppserver",
+    "sfmd",
+    "mauthner",
+    "defender",
+    "fourgram"
+   ],
+   "n_rare_in_top500": 483
+  },
+  "residual IDF (RIDF)": {
+   "keyword_ranks": {
+    "bayesian": 1871,
+    "graphical": 3135,
+    "gaussian": 3589,
+    "support": 5500,
+    "vector": 5690,
+    "kernel": 1052,
+    "representation": 4918,
+    "regression": 2063,
+    "classification": 3357
+   },
+   "top12": [
+    "dialogue",
+    "lrta",
+    "predisposition",
+    "oam",
+    "ecam",
+    "cmm",
+    "sulu",
+    "ppserver",
+    "sfmd",
+    "mauthner",
+    "defender",
+    "fourgram"
+   ],
+   "n_rare_in_top500": 497
+  },
+  "RIDF, $\\mathrm{df}_w\\ge50$": {
+   "keyword_ranks": {
+    "bayesian": 124,
+    "graphical": 368,
+    "gaussian": 453,
+    "support": 935,
+    "vector": 998,
+    "kernel": 23,
+    "representation": 792,
+    "regression": 153,
+    "classification": 404
+   },
+   "top12": [
+    "hmm",
+    "policy",
+    "oscillator",
+    "student",
+    "pca",
+    "spike",
+    "chip",
+    "mlp",
+    "attractor",
+    "rbf",
+    "margin",
+    "controller"
+   ],
+   "n_rare_in_top500": 0
+  },
+  "\\textbf{chosen: fusion of tf-idf and RIDF ($\\mathrm{df}_w\\ge50$)}": {
+   "keyword_ranks": {
+    "bayesian": 90,
+    "graphical": 633,
+    "gaussian": 75,
+    "support": 530,
+    "vector": 82,
+    "kernel": 10,
+    "representation": 151,
+    "regression": 118,
+    "classification": 105
+   },
+   "top12": [
+    "chip",
+    "hmm",
+    "policy",
+    "spike",
+    "classifier",
+    "cell",
+    "motion",
+    "object",
+    "circuit",
+    "kernel",
+    "controller",
+    "eye"
+   ],
+   "n_rare_in_top500": 0
+  }
+ },
+ "chosen": {
+  "n_keep": 700,
+  "df_min": 50,
+  "rrf_k": 60,
+  "keyword_ranks": {
+   "bayesian": 90,
+   "graphical": 633,
+   "gaussian": 75,
+   "support": 530,
+   "vector": 82,
+   "kernel": 10,
+   "representation": 151,
+   "regression": 118,
+   "classification": 105
+  },
+  "top40": [
+   "chip",
+   "hmm",
+   "policy",
+   "spike",
+   "classifier",
+   "cell",
+   "motion",
+   "object",
+   "circuit",
+   "kernel",
+   "controller",
+   "eye",
+   "expert",
+   "reinforcement",
+   "mlp",
+   "image",
+   "rbf",
+   "neuron",
+   "attractor",
+   "speech",
+   "oscillator",
+   "pca",
+   "student",
+   "tree",
+   "robot",
+   "analog",
+   "action",
+   "auditory",
+   "visual",
+   "word",
+   "tangent",
+   "unit",
+   "margin",
+   "cluster",
+   "speaker",
+   "training",
+   "hidden",
+   "filter",
+   "images",
+   "recurrent"
+  ],
+  "bottom_frequent": [
+   "neural",
+   "result",
+   "number",
+   "processing",
+   "large",
+   "form",
+   "paper",
+   "small",
+   "simple",
+   "computation",
+   "similar",
+   "application",
+   "university",
+   "general",
+   "note",
+   "computer",
+   "research",
+   "present",
+   "defined",
+   "tion",
+   "found",
+   "part",
+   "find",
+   "science",
+   "press"
+  ],
+  "n_keep_500_missing": [
+   "graphical",
+   "support"
+  ]
+ },
+ "keyword_stats": {
+  "bayesian": {
+   "cf": 1250,
+   "df": 259,
+   "idf": 1.8720991331027343,
+   "ridf": 1.2257836300687477,
+   "r_tfidf": 88,
+   "r_ridf": 124
+  },
+  "graphical": {
+   "cf": 222,
+   "df": 83,
+   "idf": 3.010086587005674,
+   "ridf": 0.9186462999070124,
+   "r_tfidf": 1256,
+   "r_ridf": 368
+  },
+  "gaussian": {
+   "cf": 3067,
+   "df": 609,
+   "idf": 1.017108927092375,
+   "ridf": 0.8405842512361654,
+   "r_tfidf": 31,
+   "r_ridf": 453
+  },
+  "support": {
+   "cf": 1009,
+   "df": 435,
+   "idf": 1.353581163713588,
+   "ridf": 0.5566986295230345,
+   "r_tfidf": 319,
+   "r_ridf": 935
+  },
+  "vector": {
+   "cf": 5710,
+   "df": 960,
+   "idf": 0.5619939103403901,
+   "ridf": 0.5277296740200954,
+   "r_tfidf": 26,
+   "r_ridf": 998
+  },
+  "kernel": {
+   "cf": 1204,
+   "df": 174,
+   "idf": 2.2698718955877433,
+   "ridf": 1.5980760605689053,
+   "r_tfidf": 52,
+   "r_ridf": 23
+  },
+  "representation": {
+   "cf": 3358,
+   "df": 777,
+   "idf": 0.7734868444346245,
+   "ridf": 0.6271407470193283,
+   "r_tfidf": 63,
+   "r_ridf": 792
+  },
+  "regression": {
+   "cf": 1164,
+   "df": 258,
+   "idf": 1.8759676098806546,
+   "ridf": 1.1808808956760068,
+   "r_tfidf": 109,
+   "r_ridf": 153
+  },
+  "classification": {
+   "cf": 2391,
+   "df": 530,
+   "idf": 1.1560501882561045,
+   "ridf": 0.8793025032819239,
+   "r_tfidf": 49,
+   "r_ridf": 404
+  }
+ },
+ "pruned": {
+  "W": 700,
+  "n_train": 849389,
+  "n_test": 211584,
+  "frac_train_tokens_kept": 0.4900517174533135,
+  "docs_without_train": 3,
+  "docs_without_test": 8,
+  "median_doc_len": 507.0
+ }
+}

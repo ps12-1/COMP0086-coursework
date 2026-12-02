@@ -1,0 +1,84 @@
+{
+ "corpus_symbols": 3191736,
+ "n_zero_bigrams": 1699,
+ "n_bigrams": 2809,
+ "unseen_symbols": [
+  "[",
+  "]"
+ ],
+ "max_abs_phi_minus_stationary": 2.936496333282024e-07,
+ "final_L": [
+  -3547.8098390929085,
+  -3546.6457306311245,
+  -3546.6457306311245,
+  -3546.6457306311245,
+  -3546.6457306311245,
+  -3546.6457306311245,
+  -3546.6457306311245,
+  -3546.6457306311245,
+  -3547.8098390929085,
+  -3546.6457306311245
+ ],
+ "best_L": [
+  -3546.6457306311245,
+  -3546.6457306311245,
+  -3546.6457306311245,
+  -3546.6457306311245,
+  -3546.6457306311245,
+  -3546.6457306311245,
+  -3546.6457306311245,
+  -3546.6457306311245,
+  -3546.6457306311245,
+  -3546.6457306311245
+ ],
+ "rand_final_L": [
+  -4997.3311386808045,
+  -3547.8098390929085,
+  -6320.473470377123,
+  -3546.6457306311245,
+  -6222.277764755615
+ ],
+ "acc": [
+  0.15935,
+  0.1578,
+  0.1592,
+  0.155,
+  0.15865,
+  0.15785,
+  0.15545,
+  0.15345,
+  0.157,
+  0.1566
+ ],
+ "decoded": "in my younger and more vulnerable years my father gave me some advice that i've been turning over in my mind ever since. \"whenever you feel like criticizing any one,\" he told me, \"just remember that all the people in this world haven't had the advantages that you've had.\" he didn't say any more but we've always been unusually communicative in a reserved way, and i understood that he meant a great deal more than that. in consequence i'm inclined to reserve all judgments, a habit that has opened up many curious natures to me and also made me the victim of not a few veteran bores. the abnormal mind is quick to detect and attach itself to this quality when it appears in a normal person, and so it came about that in college i was unjustly accused of being a politician, because i was privy to the secret griefs of wild, unknown men. most of the confidences were unsought--frequently i have feigned sleep, preoccupation, or a hostile levity when i realized by some unmistakable sign that an intimate revelation was quivering on the horizon--for the intimate revelations of young men or at least the terms in which they express them are usually plagiaristic and marred by obvious suppressions. reserving judgments is a matter of infinite hope. i am still a little afraid of missing something if i forget that, as my father snobbishly suggested, and i snobbishly repeat a sense of the fundamental decencies is parcelled out unequally at birth.",
+ "L_best": -3546.6457306311245,
+ "agreement_with_best": [
+  0.9868512110726644,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  0.9868512110726644,
+  1.0
+ ],
+ "agreement_rand": [
+  0.1301038062283737,
+  0.9868512110726644,
+  0.0,
+  1.0,
+  0.010380622837370242
+ ],
+ "chain0_agreement": 0.9868512110726644,
+ "chain0_first_correct60": 4100,
+ "unigram_only_agreement": 0.39377162629757784,
+ "unigram_only_text": "on lw whunyes tnm lhse fudnestpde wetsi lw gtares ytfe le ihle tmfoce arta okfe peen ausnony hfes on lw lonm efes ioncev 'brenefes whu geed doxe csoaoco?ony tnw hne.' re ahdm le. '-uia selelpes arta t",
+ "unigram_nats_per_char": 2.973688577761326,
+ "bigram_nats_per_char": 2.4544261111634076,
+ "plain_unseen_bigrams": 0,
+ "distinct_trigrams_seen": 10161,
+ "possible_trigrams": 148877,
+ "distinct_bigrams_seen": 1110
+}
